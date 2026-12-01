@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-11-28.md",
+                "file": "aws/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-11-28"
+              "title": "Untitled"
             }
           }
         ],
@@ -214,8 +214,10 @@
   },
   "active": "ede6da71a951f602",
   "lastOpenFiles": [
-    "2026-11-27.md",
     "2026-11-28.md",
+    "aws/Untitled.md",
+    "aws",
+    "2026-11-27.md",
     "2026-11-26.md",
     "2026-11-22.md",
     "windows log id.md",
@@ -254,7 +256,6 @@
     "folderinautomationnotes/automationnotes/Azure Network.md",
     "folderinautomationnotes/automationnotes/01-Daily/README.md",
     "Ai-200/Connect and Consume Azure Services (20–25%).md",
-    "2026-08-26.md",
     "Ai-200",
     "folderinautomationnotes/automationnotes/automationnotes",
     "folderinautomationnotes/automationnotes/Untitled.canvas",
@@ -263,7 +264,6 @@
     "folderinautomationnotes/automationnotes/01-Daily",
     "Untitled 2.canvas",
     "automationnotes/testfile0813.txt",
-    "automationnotes/New Text Document.txt",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
