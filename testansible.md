@@ -81,3 +81,25 @@ By default, Ansible will look in most role directories for a `main.yml` file for
 Note
 
 ![[Pasted image 20261205083300.png]]
+
+**Ansible Galaxy roles** are ==reusable, self-contained automation packages hosted on [Ansible Galaxy](https://galaxy.ansible.com/) that bundle tasks, variables, templates, files, and handlers== so you don't have to write common setup code from scratch.
+
+How Role Structure Works
+
+A standard role organizes automation into predictable folders: [[1](https://kokil.com.np/blog/ansible-roles-and-galaxy)]
+
+- `tasks/` — Main list of tasks executed by the role.
+
+- `defaults/` — Low-priority variables meant to be overridden easily.
+
+- `vars/` — Higher-priority variables specific to the role.
+
+- `handlers/` — Tasks triggered by `notify` (such as restarting a service).
+
+- `templates/` — Jinja2 (`.j2`) configuration templates.
+
+- `files/` — Static files copied directly to target hosts.
+
+- `meta/` — Metadata, platform support, and role dependencie
+
+in Ansible, the **`register` keyword captures the output of a task and stores it in a variable** for use in subsequent tasks within the same playbook run
