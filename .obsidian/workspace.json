@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-12.md",
+                "file": "2026-12-15.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-12"
+              "title": "2026-12-15"
             }
           }
         ],
@@ -228,10 +228,11 @@
   },
   "active": "1033444344271721",
   "lastOpenFiles": [
+    "2026-12-12.md",
+    "2026-12-15.md",
     "Pasted image 20261213095751.png",
     "Pasted image 20261212092121.png",
     "testansible.md",
-    "2026-12-12.md",
     "Pasted image 20261205083300.png",
     "aws/Untitled.md",
     "ansible",
@@ -265,7 +266,6 @@
     "Pasted image 20260830093344.png",
     "folderinautomationnotes/Azure Governance.md",
     "Pasted image 20260828152350.png",
-    "Pasted image 20260828151045.png",
     "folderinautomationnotes/az104/Untitled",
     "folderinautomationnotes/az104",
     "folderinautomationnotes/Azure Storage.md",
